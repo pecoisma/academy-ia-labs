@@ -1,0 +1,2 @@
+Place ici le code de ton serveur (par exemple serveur.py). Il doit écouter sur 0.0.0.0:8000,
+répondre 200 sur /health une fois le modèle chargé, et exposer ses métriques Prometheus sur /metrics.

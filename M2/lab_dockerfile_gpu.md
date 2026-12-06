@@ -4,6 +4,8 @@
 
 > **Leçon d'origine :** M2 · section « Containerisation GPU » · leçon `s1l5`.
 > Garde la leçon ouverte à côté : elle porte le contexte pédagogique complet, ce document est ton support d'exécution.
+>
+> **Niveau : guidé**, chaque étape est décrite : tu suis, tu observes, tu comprends.
 
 ## Contexte
 
@@ -27,4 +29,4 @@ Ton compte-rendu : la sortie de nvidia-smi dans le conteneur (GPU + driver + CU
 
 ---
 
-*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*
+*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*

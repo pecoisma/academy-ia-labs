@@ -1,0 +1,6 @@
+exigence,ce qu'elle demande,réponse d'architecture,preuve dans le dossier,statut et date de vérification
+19.2,"stockage, traitement et administration depuis l'UE","[ta réponse]","[schéma, procédure, journal]","[à l'état du JJ/MM/AAAA]"
+19.6.a,"siège social de l'hébergeur dans l'UE","[ta réponse]","[catalogue ANSSI : offre, dates de visa]","[à l'état du JJ/MM/AAAA]"
+19.6.b,"capital hors UE : au plus 24 % par entité, 39 % au total ; ni veto ni majorité des organes de direction","[ta réponse]","[source]","[à l'état du JJ/MM/AAAA]"
+19.6.c,"aucun tiers hors UE ne peut accéder aux données, journaux compris","[ta réponse]","[flux réseau, egress, journaux]","[à l'état du JJ/MM/AAAA]"
+19.6.d,"autonomie d'exploitation","[ta réponse]","[procédures, équipes]","[à l'état du JJ/MM/AAAA]"

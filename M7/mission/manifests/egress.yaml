@@ -1,0 +1,46 @@
+# academy IA by café crème · M7 · kit de mission · l'egress, coupé par défaut
+# Rappel du lab : sans CNI qui implémente les NetworkPolicy (Calico, Cilium…), ces objets ne bloquent RIEN.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny-egress
+  namespace: ia-souveraine
+spec:
+  podSelector: {}
+  policyTypes: [Egress]
+---
+# Sans cette exception, plus aucun nom de service ne se résout dans le namespace (DNS bloqué par la règle précédente)
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-egress-dns
+  namespace: ia-souveraine
+spec:
+  podSelector: {}
+  policyTypes: [Egress]
+  egress:
+    - to:
+        - namespaceSelector:
+            matchLabels: {kubernetes.io/metadata.name: kube-system}
+          podSelector:
+            matchLabels: {k8s-app: kube-dns}
+      ports:
+        - {protocol: UDP, port: 53}
+        - {protocol: TCP, port: 53}
+---
+# La seule sortie autorisée de l'API : l'endpoint LLM interne
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-egress-llm-interne
+  namespace: ia-souveraine
+spec:
+  podSelector:
+    matchLabels: {app: assistant-api}
+  policyTypes: [Egress]
+  egress:
+    - to:
+        - podSelector:
+            matchLabels: {app: llm-interne}
+      ports:
+        - {protocol: TCP, port: 8000}

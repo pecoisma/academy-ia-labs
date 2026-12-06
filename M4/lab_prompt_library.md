@@ -4,6 +4,8 @@
 
 > **Leçon d'origine :** M4 · section « Prompt Engineering Avancé » · leçon `s1l8`.
 > Garde la leçon ouverte à côté : elle porte le contexte pédagogique complet, ce document est ton support d'exécution.
+>
+> **Niveau : semi-guidé**, le but et les repères sont donnés : le chemin, c'est à toi de le trouver.
 
 ## Contexte
 
@@ -27,4 +29,4 @@ Ton compte-rendu : tes quatre patrons de prompt et, pour chacun, ce qu'il chang
 
 ---
 
-*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*
+*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*

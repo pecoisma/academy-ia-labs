@@ -1,0 +1,164 @@
+[INFO] [config.py] DeepSpeedEngine configuration:
+[INFO] [config.py]   train_batch_size ............... 128
+[INFO] [config.py]   train_micro_batch_size_per_gpu . 4
+[INFO] [config.py]   gradient_accumulation_steps .... 8
+[INFO] [config.py]   bf16 ........................... {"enabled": true}
+[INFO] [config.py]   zero_optimization .............. {"stage": 3}
+[INFO] [config.py]   steps_per_print ................ 500
+[INFO] [logging.py] [Rank 0] step=500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=4000/global_step=500, RunningAvgSamplesPerSec=17.47, CurrSamplesPerSec=18.41, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=1000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=8000/global_step=1000, RunningAvgSamplesPerSec=18.00, CurrSamplesPerSec=18.59, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=1500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=12000/global_step=1500, RunningAvgSamplesPerSec=18.23, CurrSamplesPerSec=18.73, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step2000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step2000 is ready now!
+[INFO] [logging.py] [Rank 0] step=2000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=16000/global_step=2000, RunningAvgSamplesPerSec=18.20, CurrSamplesPerSec=16.42, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=2500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=20000/global_step=2500, RunningAvgSamplesPerSec=18.32, CurrSamplesPerSec=18.92, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=3000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=24000/global_step=3000, RunningAvgSamplesPerSec=18.37, CurrSamplesPerSec=18.69, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=3500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=28000/global_step=3500, RunningAvgSamplesPerSec=18.42, CurrSamplesPerSec=18.41, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step4000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step4000 is ready now!
+[INFO] [logging.py] [Rank 0] step=4000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=32000/global_step=4000, RunningAvgSamplesPerSec=18.39, CurrSamplesPerSec=16.37, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=4500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=36000/global_step=4500, RunningAvgSamplesPerSec=18.42, CurrSamplesPerSec=18.68, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=5000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=40000/global_step=5000, RunningAvgSamplesPerSec=18.44, CurrSamplesPerSec=18.46, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=5500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=44000/global_step=5500, RunningAvgSamplesPerSec=18.46, CurrSamplesPerSec=18.91, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step6000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step6000 is ready now!
+[INFO] [logging.py] [Rank 0] step=6000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=48000/global_step=6000, RunningAvgSamplesPerSec=18.44, CurrSamplesPerSec=16.51, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=6500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=52000/global_step=6500, RunningAvgSamplesPerSec=18.45, CurrSamplesPerSec=18.37, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=7000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=56000/global_step=7000, RunningAvgSamplesPerSec=18.45, CurrSamplesPerSec=18.57, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=7500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=60000/global_step=7500, RunningAvgSamplesPerSec=18.47, CurrSamplesPerSec=18.84, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step8000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step8000 is ready now!
+[INFO] [logging.py] [Rank 0] step=8000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=64000/global_step=8000, RunningAvgSamplesPerSec=18.45, CurrSamplesPerSec=16.59, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=8500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=68000/global_step=8500, RunningAvgSamplesPerSec=18.46, CurrSamplesPerSec=18.83, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=9000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=72000/global_step=9000, RunningAvgSamplesPerSec=18.48, CurrSamplesPerSec=18.39, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=9500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=76000/global_step=9500, RunningAvgSamplesPerSec=18.49, CurrSamplesPerSec=18.50, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step10000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step10000 is ready now!
+[INFO] [logging.py] [Rank 0] step=10000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=80000/global_step=10000, RunningAvgSamplesPerSec=18.48, CurrSamplesPerSec=16.51, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=10500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=84000/global_step=10500, RunningAvgSamplesPerSec=18.49, CurrSamplesPerSec=18.92, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=11000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=88000/global_step=11000, RunningAvgSamplesPerSec=18.50, CurrSamplesPerSec=18.82, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=11500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=92000/global_step=11500, RunningAvgSamplesPerSec=18.51, CurrSamplesPerSec=18.67, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step12000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step12000 is ready now!
+[INFO] [logging.py] [Rank 0] step=12000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=96000/global_step=12000, RunningAvgSamplesPerSec=18.50, CurrSamplesPerSec=16.42, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=12500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=100000/global_step=12500, RunningAvgSamplesPerSec=18.51, CurrSamplesPerSec=18.65, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=13000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=104000/global_step=13000, RunningAvgSamplesPerSec=18.51, CurrSamplesPerSec=18.64, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=13500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=108000/global_step=13500, RunningAvgSamplesPerSec=18.51, CurrSamplesPerSec=18.80, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step14000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step14000 is ready now!
+[INFO] [logging.py] [Rank 0] step=14000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=112000/global_step=14000, RunningAvgSamplesPerSec=18.50, CurrSamplesPerSec=16.47, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=14500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=116000/global_step=14500, RunningAvgSamplesPerSec=18.51, CurrSamplesPerSec=18.84, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=15000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=120000/global_step=15000, RunningAvgSamplesPerSec=18.52, CurrSamplesPerSec=18.87, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=15500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=124000/global_step=15500, RunningAvgSamplesPerSec=18.52, CurrSamplesPerSec=18.93, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step16000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step16000 is ready now!
+[INFO] [logging.py] [Rank 0] step=16000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=128000/global_step=16000, RunningAvgSamplesPerSec=18.51, CurrSamplesPerSec=16.18, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=16500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=132000/global_step=16500, RunningAvgSamplesPerSec=18.51, CurrSamplesPerSec=18.43, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=17000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=136000/global_step=17000, RunningAvgSamplesPerSec=18.51, CurrSamplesPerSec=18.52, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=17500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=140000/global_step=17500, RunningAvgSamplesPerSec=18.52, CurrSamplesPerSec=18.73, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step18000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step18000 is ready now!
+[INFO] [logging.py] [Rank 0] step=18000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=144000/global_step=18000, RunningAvgSamplesPerSec=18.51, CurrSamplesPerSec=16.57, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=18500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=148000/global_step=18500, RunningAvgSamplesPerSec=18.51, CurrSamplesPerSec=18.80, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=19000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=152000/global_step=19000, RunningAvgSamplesPerSec=18.52, CurrSamplesPerSec=18.68, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=19500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=156000/global_step=19500, RunningAvgSamplesPerSec=18.52, CurrSamplesPerSec=18.76, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step20000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step20000 is ready now!
+[INFO] [logging.py] [Rank 0] step=20000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=160000/global_step=20000, RunningAvgSamplesPerSec=18.51, CurrSamplesPerSec=16.22, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=20500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=164000/global_step=20500, RunningAvgSamplesPerSec=18.52, CurrSamplesPerSec=18.54, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=21000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=168000/global_step=21000, RunningAvgSamplesPerSec=18.52, CurrSamplesPerSec=18.91, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[WARNING] [launch.py] 2026-11-25T01:59:29 worker group on node-02 lost (spot interruption), job stopped
+[INFO] [engine.py] [Rank 0] Loading checkpoint: /ckpt/global_step20000 (resharding ZeRO-3, 4 ranks)
+[INFO] [engine.py] [Rank 0] DeepSpeedEngine re-initialized after restart
+[INFO] [logging.py] [Rank 0] step=20500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=164000/global_step=20500, RunningAvgSamplesPerSec=16.14, CurrSamplesPerSec=16.33, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=21000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=168000/global_step=21000, RunningAvgSamplesPerSec=16.19, CurrSamplesPerSec=16.28, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=21500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=172000/global_step=21500, RunningAvgSamplesPerSec=16.21, CurrSamplesPerSec=16.36, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step22000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step22000 is ready now!
+[INFO] [logging.py] [Rank 0] step=22000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=176000/global_step=22000, RunningAvgSamplesPerSec=16.13, CurrSamplesPerSec=14.42, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=22500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=180000/global_step=22500, RunningAvgSamplesPerSec=16.14, CurrSamplesPerSec=16.21, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=23000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=184000/global_step=23000, RunningAvgSamplesPerSec=16.15, CurrSamplesPerSec=16.07, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=23500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=188000/global_step=23500, RunningAvgSamplesPerSec=16.16, CurrSamplesPerSec=16.04, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step24000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step24000 is ready now!
+[INFO] [logging.py] [Rank 0] step=24000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=192000/global_step=24000, RunningAvgSamplesPerSec=16.12, CurrSamplesPerSec=14.54, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=24500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=196000/global_step=24500, RunningAvgSamplesPerSec=16.12, CurrSamplesPerSec=15.98, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=25000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=200000/global_step=25000, RunningAvgSamplesPerSec=16.13, CurrSamplesPerSec=16.25, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=25500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=204000/global_step=25500, RunningAvgSamplesPerSec=16.14, CurrSamplesPerSec=16.20, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step26000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step26000 is ready now!
+[INFO] [logging.py] [Rank 0] step=26000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=208000/global_step=26000, RunningAvgSamplesPerSec=16.11, CurrSamplesPerSec=14.60, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=26500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=212000/global_step=26500, RunningAvgSamplesPerSec=16.12, CurrSamplesPerSec=16.45, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=27000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=216000/global_step=27000, RunningAvgSamplesPerSec=16.13, CurrSamplesPerSec=16.42, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=27500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=220000/global_step=27500, RunningAvgSamplesPerSec=16.14, CurrSamplesPerSec=16.43, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step28000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step28000 is ready now!
+[INFO] [logging.py] [Rank 0] step=28000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=224000/global_step=28000, RunningAvgSamplesPerSec=16.12, CurrSamplesPerSec=14.29, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=28500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=228000/global_step=28500, RunningAvgSamplesPerSec=16.13, CurrSamplesPerSec=16.24, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=29000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=232000/global_step=29000, RunningAvgSamplesPerSec=16.14, CurrSamplesPerSec=16.45, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [logging.py] [Rank 0] step=29500, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=236000/global_step=29500, RunningAvgSamplesPerSec=16.13, CurrSamplesPerSec=16.33, MemAllocated=31.4GB, MaxMemAllocated=61.8GB
+[INFO] [engine.py] [Rank 0] Saving model checkpoint: /ckpt/global_step30000
+[INFO] [torch_checkpoint_engine.py] [Torch] Checkpoint global_step30000 is ready now!
+[INFO] [logging.py] [Rank 0] step=30000, skipped=0, lr=[3.00e-05], mom=[(0.9, 0.95)]
+[INFO] [timer.py] epoch=0/micro_step=240000/global_step=30000, RunningAvgSamplesPerSec=16.12, CurrSamplesPerSec=14.32, MemAllocated=31.4GB, MaxMemAllocated=61.8GB

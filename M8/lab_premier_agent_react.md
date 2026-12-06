@@ -4,10 +4,12 @@
 
 > **Leçon d'origine :** M8 · section « Fondamentaux des Agents » · leçon `s1l5`.
 > Garde la leçon ouverte à côté : elle porte le contexte pédagogique complet, ce document est ton support d'exécution.
+>
+> **Niveau : guidé**, chaque étape est décrite : tu suis, tu observes, tu comprends.
 
 ## Contexte
 
-Aucun GPU requis : un agent ne fait que des appels d'API, le runtime CPU de Colab gratuit suffit (outillage sourcé M4). Tu apportes ta clé (OpenAI / Anthropic / Google / Mistral, grille M6), sur un tier MILIEU ou ÉCO. Règle d'or, transmise avant la première ligne de code : configurer un plafond / une alerte de dépense dans la console du fournisseur AVANT le premier run. Coût total du lab, méthode M6 affichée : ~20-40 appels de ~1 500 tokens in / 300 out sur tier milieu (2/10 $ par Mtok) → ~0,006 $ l'appel → 0,12-0,24 $.
+Aucun GPU requis : un agent ne fait que des appels d'API, le runtime CPU de Colab gratuit suffit (outillage sourcé M4). Tu apportes ta clé (OpenAI / Anthropic / Google / Mistral, grille M6), sur un tier MILIEU ou ÉCO. Règle d'or, transmise avant la première ligne de code : configurer un plafond / une alerte de dépense dans la console du fournisseur AVANT le premier run. Coût total du lab, méthode M6 affichée : ~20-40 appels de ~1 500 tokens in / 300 out sur tier milieu (2/10 $ par Mtok) → ~0,006 $ l'appel → 0,12-0,24 $.
 
 ## Objectif
 
@@ -27,4 +29,4 @@ Ton relevé : itérations consommées par run, coût mesuré vs estimé, et la 
 
 ---
 
-*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*
+*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*

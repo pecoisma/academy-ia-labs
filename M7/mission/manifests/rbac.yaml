@@ -1,0 +1,31 @@
+# academy IA by café crème · M7 · kit de mission · le moindre privilège du service account de l'API
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: assistant-api
+  namespace: ia-souveraine
+automountServiceAccountToken: false     # TODO : à passer à true seulement si l'API doit parler au plan de contrôle
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  namespace: ia-souveraine
+  name: lecteur-config
+rules:
+  - apiGroups: [""]
+    resources: ["configmaps"]
+    verbs: ["get", "list"]                # aucun accès aux Secrets : vérifie-le avec kubectl auth can-i
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  namespace: ia-souveraine
+  name: assistant-api-lecteur-config
+subjects:
+  - kind: ServiceAccount
+    name: assistant-api
+    namespace: ia-souveraine
+roleRef:
+  kind: Role
+  name: lecteur-config
+  apiGroup: rbac.authorization.k8s.io

@@ -1,0 +1,25 @@
+# Pièce 2 · la vérification, côté client
+# Le client récupère la chaîne de certificats AMD, vérifie la chaîne puis le rapport, et compare la mesure attendue et son propre nonce. Messages exacts de snpguest quand tout est conforme.
+# Reconstitution pédagogique : valeurs d'exemple, formats réels.
+
+# Côté client : la chaîne AMD vient du KDS (Key Distribution Service)
+$ snpguest fetch ca pem ./certs-kds -r attestation-report.bin -e vcek
+$ snpguest fetch vcek pem ./certs-kds attestation-report.bin
+$ snpguest verify certs ./certs-kds
+The AMD ARK was self-signed!
+The AMD ASK was signed by the AMD ARK!
+The VCEK was signed by the AMD ASK!
+
+# Mesure attendue (publiée par l'opérateur) et nonce du client, comparés au rapport
+$ snpguest verify attestation \
+    --measurement 0x80bf53d7c2ac9a869cabc382743e110c5a7d680e32221d84c1cbe618dcb3975f34306f9c9a45d47239e5da3cb077e522 \
+    --report-data 0x03b9689f0504a2d26471ea912f1b86fbd28ea7ae13eca0f2af42248d06666f64e66a55ca3a57180bfb30d447bd5386d9e09230eaa883ac61f6177b6e17999002 \
+    ./certs-kds attestation-report.bin
+Reported TCB Boot Loader from certificate matches the attestation report.
+Reported TCB TEE from certificate matches the attestation report.
+Reported TCB SNP from certificate matches the attestation report.
+Reported TCB Microcode from certificate matches the attestation report.
+Chip ID from certificate matches the attestation report.
+VEK signed the Attestation Report!
+Measurement verified successfully.
+Report Data verified successfully.

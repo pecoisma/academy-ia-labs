@@ -1,0 +1,77 @@
+# Pièce 3 · les jetons NVIDIA du lundi, un par GPU
+# Même VM, deux GPU H100 : le client demande leur attestation au service NRAS avec un nonce frais de 32 octets. Le service rend un jeton global et un jeton détaché par GPU, signés ES384. Charges utiles décodées : noms et structure des claims du format NVIDIA (version 3.0), valeurs d'exemple.
+# Reconstitution pédagogique : valeurs d'exemple, formats réels.
+
+# Nonce GPU envoyé par le client (32 octets) :
+# 88cf1f07c74b558f9772d3302b206e9ac4f782a29dfbf4446daf42c879763cd3
+
+# Jeton global (en-tête : "alg": "ES384"), charge utile décodée
+{
+  "sub": "NVIDIA-PLATFORM-ATTESTATION",
+  "x-nvidia-ver": "3.0",
+  "nbf": 1796029080,
+  "iss": "https://nras.attestation.nvidia.com",
+  "x-nvidia-overall-att-result": true,
+  "submods": {
+    "GPU-0": ["DIGEST", ["SHA-256", "a699870795d0523c0d5ea5dec750eed22fb37f9ab23e557bd8d05e1ab07a28fa"]],
+    "GPU-1": ["DIGEST", ["SHA-256", "580a480a464851d2e2a1b9c0101bc26a99f61c7d16ed0369e7b3fab9fcd382a9"]]
+  },
+  "eat_nonce": "88cf1f07c74b558f9772d3302b206e9ac4f782a29dfbf4446daf42c879763cd3",
+  "iat": 1796029200,
+  "jti": "a1fd47cb-11df-47da-bea1-2237c696a22a",
+  "exp": 1796032800
+}
+
+# Jeton détaché GPU-0 (en-tête : "alg": "ES384"), charge utile décodée
+{
+  "measres": "success",
+  "x-nvidia-gpu-arch-check": true,
+  "x-nvidia-gpu-driver-version": "570.172.08",
+  "x-nvidia-gpu-vbios-version": "96.00.9F.00.01",
+  "x-nvidia-gpu-attestation-report-cert-chain": {
+    "x-nvidia-cert-expiration-date": "9999-12-31T23:59:59",
+    "x-nvidia-cert-status": "valid",
+    "x-nvidia-cert-ocsp-status": "good",
+    "x-nvidia-cert-revocation-reason": null
+  },
+  "x-nvidia-gpu-attestation-report-cert-chain-fwid-match": true,
+  "x-nvidia-gpu-attestation-report-parsed": true,
+  "x-nvidia-gpu-attestation-report-nonce-match": true,
+  "x-nvidia-gpu-attestation-report-signature-verified": true,
+  "x-nvidia-gpu-driver-rim-fetched": true,
+  "x-nvidia-gpu-driver-rim-schema-validated": true,
+  "x-nvidia-gpu-driver-rim-cert-chain": {
+    "x-nvidia-cert-expiration-date": "2027-08-19T03:10:39",
+    "x-nvidia-cert-status": "valid",
+    "x-nvidia-cert-ocsp-status": "good",
+    "x-nvidia-cert-revocation-reason": null
+  },
+  "x-nvidia-gpu-driver-rim-signature-verified": true,
+  "x-nvidia-gpu-driver-rim-version-match": true,
+  "x-nvidia-gpu-driver-rim-measurements-available": true,
+  "x-nvidia-gpu-vbios-rim-fetched": true,
+  "x-nvidia-gpu-vbios-rim-schema-validated": true,
+  "x-nvidia-gpu-vbios-rim-cert-chain": {
+    "x-nvidia-cert-expiration-date": "2027-05-22T23:17:58",
+    "x-nvidia-cert-status": "valid",
+    "x-nvidia-cert-ocsp-status": "good",
+    "x-nvidia-cert-revocation-reason": null
+  },
+  "x-nvidia-gpu-vbios-rim-version-match": true,
+  "x-nvidia-gpu-vbios-rim-signature-verified": true,
+  "x-nvidia-gpu-vbios-rim-measurements-available": true,
+  "x-nvidia-gpu-vbios-index-no-conflict": true,
+  "eat_nonce": "88cf1f07c74b558f9772d3302b206e9ac4f782a29dfbf4446daf42c879763cd3",
+  "hwmodel": "GH100 A01 GSP BROM",
+  "ueid": "348502628271964374759690239214722646073193558500",
+  "oemid": "5703",
+  "iss": "https://nras.attestation.nvidia.com",
+  "nbf": 1796029080,
+  "exp": 1796032800,
+  "iat": 1796029200,
+  "jti": "6d89c38c-9109-4c26-ac2d-29deeb7e20cd",
+  "secboot": true,
+  "dbgstat": "disabled"
+}
+
+# Jeton détaché GPU-1 : identique au GPU-0, sauf ueid et jti (un jeton par GPU)

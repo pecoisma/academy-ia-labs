@@ -4,6 +4,8 @@
 
 > **Leçon d'origine :** M2 · section « Orchestration Kubernetes » · leçon `s2l4`.
 > Garde la leçon ouverte à côté : elle porte le contexte pédagogique complet, ce document est ton support d'exécution.
+>
+> **Niveau : guidé**, chaque étape est décrite : tu suis, tu observes, tu comprends.
 
 ## Contexte
 
@@ -27,4 +29,4 @@ Ton compte-rendu : réplicas avant/après la charge, et le délai de scale-up o
 
 ---
 
-*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*
+*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*

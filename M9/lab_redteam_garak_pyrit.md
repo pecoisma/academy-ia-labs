@@ -4,6 +4,8 @@
 
 > **Leçon d'origine :** M9 · section « Red Teaming Pratique » · leçon `s3l5`.
 > Garde la leçon ouverte à côté : elle porte le contexte pédagogique complet, ce document est ton support d'exécution.
+>
+> **Niveau : semi-guidé**, le but et les repères sont donnés : le chemin, c'est à toi de le trouver.
 
 ## Contexte
 
@@ -27,4 +29,4 @@ Tes artefacts : le hit log garak, l'export memory DuckDB PyRIT, et le tableau d
 
 ---
 
-*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*
+*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*

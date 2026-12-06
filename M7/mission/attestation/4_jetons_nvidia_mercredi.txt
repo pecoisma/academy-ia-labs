@@ -1,0 +1,34 @@
+# Pièce 4 · les jetons NVIDIA du mercredi, après une maintenance de l'opérateur
+# Nouvelle session, nouveau nonce. Le rapport SEV-SNP du mercredi est conforme (non reproduit). Extraits : seuls les claims utiles au lab sont montrés.
+# Reconstitution pédagogique : valeurs d'exemple, formats réels.
+
+# Nonce GPU envoyé par le client (32 octets) :
+# d8a5c1bc67a79bd9315016886deaa484c7fe800a0be279eaddc2676c29a3051b
+
+# Jeton global, extrait
+{
+  "x-nvidia-ver": "3.0",
+  "iss": "https://nras.attestation.nvidia.com",
+  "x-nvidia-overall-att-result": false,
+  "eat_nonce": "d8a5c1bc67a79bd9315016886deaa484c7fe800a0be279eaddc2676c29a3051b",
+  "iat": 1796202000
+}
+
+# Jeton détaché GPU-0, extrait (le GPU-1 donne le même résultat)
+{
+  "measres": "fail",
+  "x-nvidia-gpu-arch-check": true,
+  "x-nvidia-gpu-driver-version": "570.172.08",
+  "x-nvidia-gpu-vbios-version": "96.00.9F.00.01",
+  "x-nvidia-gpu-attestation-report-nonce-match": true,
+  "x-nvidia-gpu-attestation-report-signature-verified": true,
+  "x-nvidia-gpu-driver-rim-fetched": true,
+  "x-nvidia-gpu-driver-rim-signature-verified": true,
+  "x-nvidia-gpu-driver-rim-version-match": true,
+  "x-nvidia-gpu-driver-rim-measurements-available": true,
+  "x-nvidia-gpu-vbios-rim-version-match": true,
+  "eat_nonce": "d8a5c1bc67a79bd9315016886deaa484c7fe800a0be279eaddc2676c29a3051b",
+  "hwmodel": "GH100 A01 GSP BROM",
+  "iss": "https://nras.attestation.nvidia.com",
+  "iat": 1796202000
+}

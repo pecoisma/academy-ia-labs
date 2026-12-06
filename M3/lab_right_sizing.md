@@ -4,6 +4,8 @@
 
 > **Leçon d'origine :** M3 · section « Right-sizing » · leçon `s2l7`.
 > Garde la leçon ouverte à côté : elle porte le contexte pédagogique complet, ce document est ton support d'exécution.
+>
+> **Niveau : semi-guidé**, le but et les repères sont donnés : le chemin, c'est à toi de le trouver.
 
 ## Contexte
 
@@ -27,4 +29,4 @@ Ton compte-rendu : util GPU et VRAM used/total relevées sous charge, et ta con
 
 ---
 
-*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*
+*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*

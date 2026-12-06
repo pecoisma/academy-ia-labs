@@ -1,9 +1,11 @@
-# CLUSTER LAB (guidé) · lire une sortie torchrun/NCCL
+# Cluster lab · lire une sortie torchrun/NCCL
 
 **academy IA by café crème · M5 · Advanced Training** · *la preuve avant la promesse*
 
 > **Leçon d'origine :** M5 · section « Distributed Strategies » · leçon `s1l7`.
 > Garde la leçon ouverte à côté : elle porte le contexte pédagogique complet, ce document est ton support d'exécution.
+>
+> **Niveau : guidé**, chaque étape est décrite : tu suis, tu observes, tu comprends.
 
 ## Contexte
 
@@ -85,4 +87,4 @@ Ta lecture des deux runs : topologie (world size, mapping ranks/nœuds), transp
 
 ---
 
-*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*
+*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*

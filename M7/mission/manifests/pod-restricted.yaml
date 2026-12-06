@@ -1,0 +1,27 @@
+# academy IA by café crème · M7 · kit de mission · un Deployment conforme au profil restricted
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: assistant-api
+  namespace: ia-souveraine
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: assistant-api}
+  template:
+    metadata:
+      labels: {app: assistant-api}
+    spec:
+      serviceAccountName: assistant-api
+      securityContext:
+        runAsNonRoot: true
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: assistant-api
+          image: registry.interne/assistant-api:1.4.2    # TODO : image signée (cosign), vérifiée à l'admission
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities: {drop: ["ALL"]}
+            readOnlyRootFilesystem: true
+          ports:
+            - {containerPort: 8080}

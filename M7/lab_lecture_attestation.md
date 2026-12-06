@@ -1,9 +1,11 @@
-# Lab guidé · lire un rapport d'attestation (papier)
+# Lab · lire un rapport d'attestation (sur papier)
 
 **academy IA by café crème · M7 · Sovereign Cloud** · *la preuve avant la promesse*
 
 > **Leçon d'origine :** M7 · section « Confidential Computing » · leçon `s2l5`.
 > Garde la leçon ouverte à côté : elle porte le contexte pédagogique complet, ce document est ton support d'exécution.
+>
+> **Niveau : guidé**, chaque étape est décrite : tu suis, tu observes, tu comprends.
 
 ## Contexte
 
@@ -262,4 +264,4 @@ Ton analyse : les 3 champs qui fondent la confiance (et pourquoi), le claim non
 
 ---
 
-*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*
+*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*

@@ -1,0 +1,33 @@
+# academy IA by café crème · M2 · kit de mission
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: llm-api
+  labels: {app: llm-api}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: llm-api}
+  template:
+    metadata:
+      labels: {app: llm-api}
+    spec:
+      containers:
+        - name: serveur
+          image: REGISTRE/llm-api:0.1.0        # TODO : ton image, tag versionné (jamais latest)
+          ports:
+            - {containerPort: 8000, name: http}
+          resources:
+            limits:
+              nvidia.com/gpu: 1                # un GPU par réplica, réclamé au device plugin NVIDIA
+            requests:
+              cpu: "2"                         # TODO : à ajuster après mesure
+              memory: 16Gi
+          readinessProbe:                      # pas de trafic avant que le modèle soit chargé
+            httpGet: {path: /health, port: http}
+            initialDelaySeconds: 30
+            periodSeconds: 10
+          livenessProbe:
+            httpGet: {path: /health, port: http}
+            initialDelaySeconds: 180            # le chargement d'un 7B prend du temps : ne le tue pas trop tôt
+            periodSeconds: 20

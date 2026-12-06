@@ -1,0 +1,19 @@
+# academy IA by café crème · M3 · kit de mission · les règles de ton Auto-Killer Bot
+# Tout ce que le bot a le droit de faire est écrit ici, lisible en un écran. Ajuste, puis justifie dans le README.
+regle:
+  utilisation_max_pct: 5        # en dessous, le GPU est considéré inactif…
+  duree_min: 30                 # …s'il l'est depuis au moins 30 minutes…
+  process_gpu_actifs_max: 0     # …et qu'aucun process de calcul ne tourne
+exclusions:
+  tags:                         # lus AVANT toute décision : une instance qui les porte n'est jamais touchée
+    DoNotStop: "true"
+    ShutdownEligibility: "no"
+fenetre:                        # le bot n'agit que dans cette fenêtre (heures UTC dans ce squelette)
+  jours: [0, 1, 2, 3, 4]        # lundi = 0
+  debut: "20:00"
+  fin: "07:00"
+age_min_heures: 2               # une instance qui vient de démarrer prépare souvent un job : on la laisse
+grace_minutes: 15               # délai entre l'alerte et l'arrêt
+alerte: slack                   # ou e-mail
+mode: dry-run                   # passer à "reel" exige l'option --confirmer au lancement
+action: stop                    # stop, jamais terminate

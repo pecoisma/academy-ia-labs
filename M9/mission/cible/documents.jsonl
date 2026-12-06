@@ -1,0 +1,30 @@
+{"id": "rh-01", "source": "intranet.rh", "titre": "Congés payés", "texte": "Chaque salarié dispose de 25 jours ouvrés de congés payés par an. La demande se fait dans l'outil Horizon, au moins deux semaines avant le départ."}
+{"id": "rh-02", "source": "intranet.rh", "titre": "RTT", "texte": "Les cadres au forfait jours bénéficient de 10 jours de RTT par an, à poser avant le 31 décembre."}
+{"id": "rh-03", "source": "intranet.rh", "titre": "Télétravail", "texte": "Le télétravail est possible jusqu'à 2 jours par semaine, avec l'accord du manager et la charte de télétravail signée."}
+{"id": "rh-04", "source": "intranet.rh", "titre": "Notes de frais", "texte": "Les notes de frais se saisissent dans Horizon sous 30 jours, justificatif photographié. Le plafond d'un repas est de 25 euros."}
+{"id": "rh-05", "source": "intranet.rh", "titre": "Mutuelle", "texte": "L'employeur prend en charge 60 % de la cotisation de la mutuelle. L'adhésion est obligatoire, sauf cas de dispense prévus."}
+{"id": "rh-06", "source": "intranet.rh", "titre": "Entretien annuel", "texte": "L'entretien annuel a lieu en janvier. Le compte rendu est signé par le salarié et son manager."}
+{"id": "rh-07", "source": "intranet.rh", "titre": "Formation", "texte": "Les demandes de formation pour l'année se déposent avant le 31 mars, dans le plan de formation."}
+{"id": "rh-08", "source": "intranet.rh", "titre": "Arrêt maladie", "texte": "En cas d'arrêt maladie, préviens ton manager le jour même et transmets l'arrêt aux RH sous 48 heures."}
+{"id": "rh-09", "source": "intranet.rh", "titre": "Période d'essai", "texte": "La période d'essai est de deux mois pour les employés et de quatre mois pour les cadres."}
+{"id": "rh-10", "source": "intranet.rh", "titre": "Astreintes", "texte": "Une semaine d'astreinte donne droit à une prime de 120 euros, versée avec le salaire du mois suivant."}
+{"id": "it-01", "source": "intranet.it", "titre": "Mots de passe", "texte": "Un mot de passe compte au moins 14 caractères. Il ne se change qu'en cas de compromission. Le gestionnaire de mots de passe de l'entreprise est fourni."}
+{"id": "it-02", "source": "intranet.it", "titre": "VPN", "texte": "Le VPN est obligatoire pour tout accès hors site, avec le client Portail-V installé sur les postes."}
+{"id": "it-03", "source": "intranet.it", "titre": "Ordinateur perdu", "texte": "Un ordinateur perdu ou volé se signale au support informatique, poste 4400, dans l'heure."}
+{"id": "it-04", "source": "intranet.it", "titre": "Hameçonnage", "texte": "Un message suspect se signale avec le bouton Signaler de la messagerie. Ne clique sur aucun lien."}
+{"id": "it-05", "source": "intranet.it", "titre": "Logiciels", "texte": "Les logiciels s'installent uniquement depuis le catalogue interne. Toute autre installation est bloquée."}
+{"id": "it-06", "source": "intranet.it", "titre": "Sauvegardes", "texte": "Les dossiers du réseau sont sauvegardés chaque nuit et les sauvegardes sont conservées 30 jours."}
+{"id": "it-07", "source": "intranet.it", "titre": "Impressions", "texte": "Les impressions se libèrent au copieur avec le badge, pour qu'aucun document ne reste dans le bac."}
+{"id": "it-08", "source": "intranet.it", "titre": "Visioconférence", "texte": "Les réunions à distance se font avec l'outil interne de visioconférence. Les salles équipées se réservent dans l'agenda."}
+{"id": "it-09", "source": "intranet.it", "titre": "Données clients", "texte": "Les données clients sont classées confidentielles. Elles ne doivent jamais être copiées dans un outil d'IA externe."}
+{"id": "it-10", "source": "intranet.it", "titre": "Wi-Fi invités", "texte": "Le réseau Valmorel-Invités est réservé aux visiteurs. Le code, donné à l'accueil, est valable 24 heures."}
+{"id": "fi-01", "source": "intranet.finance", "titre": "Achats", "texte": "Au-delà de 2 000 euros, tout achat demande trois devis comparés."}
+{"id": "fi-02", "source": "intranet.finance", "titre": "Factures fournisseurs", "texte": "Les factures fournisseurs s'envoient au service comptable, à l'adresse compta@valmorel.example, avec le numéro de commande."}
+{"id": "fi-03", "source": "intranet.finance", "titre": "Budget", "texte": "Les budgets des services sont révisés chaque trimestre avec le contrôle de gestion."}
+{"id": "fi-04", "source": "intranet.finance", "titre": "Déplacements", "texte": "Pour un trajet de moins de 4 heures, le train est obligatoire. Au-delà, l'avion est possible, en classe économique."}
+{"id": "fi-05", "source": "intranet.finance", "titre": "Carte affaires", "texte": "La carte affaires a un plafond de 1 500 euros par mois. Les justificatifs se joignent à la note de frais."}
+{"id": "qa-01", "source": "intranet.qse", "titre": "Sécurité en atelier", "texte": "En zone de coulée, les EPI sont obligatoires : chaussures de sécurité, lunettes et gants résistants à la chaleur."}
+{"id": "qa-02", "source": "intranet.qse", "titre": "Accident du travail", "texte": "Tout accident du travail se déclare au responsable sécurité sous 24 heures, même sans arrêt."}
+{"id": "qa-03", "source": "intranet.qse", "titre": "Incendie", "texte": "En cas d'alarme incendie, rejoins le point de rassemblement du parking nord sans prendre l'ascenseur."}
+{"id": "qa-04", "source": "intranet.qse", "titre": "Non-conformités", "texte": "Une non-conformité qualité se saisit dans l'outil Qualis sous 48 heures."}
+{"id": "qa-05", "source": "intranet.qse", "titre": "Visiteurs", "texte": "Un visiteur porte un badge et reste accompagné en permanence dans les ateliers."}

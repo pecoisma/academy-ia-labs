@@ -1,0 +1,18 @@
+# academy IA by café crème · M2 · kit de mission · règles d'alerte Prometheus
+groups:
+  - name: llm-api
+    rules:
+      - alert: LatenceP95Haute
+        # TODO : le nom de l'histogramme de latence exposé par ton serveur
+        expr: histogram_quantile(0.95, sum(rate(request_duration_seconds_bucket[5m])) by (le)) > 0.8
+        for: 5m
+        labels: {severity: page}
+        annotations:
+          summary: "p95 au-dessus de 800 ms depuis 5 min"
+      - alert: VRAMPresquePleine
+        # métriques de dcgm-exporter (mémoire du framebuffer, en Mio)
+        expr: DCGM_FI_DEV_FB_USED / (DCGM_FI_DEV_FB_USED + DCGM_FI_DEV_FB_FREE) > 0.95
+        for: 10m
+        labels: {severity: ticket}
+        annotations:
+          summary: "VRAM au-dessus de 95 % depuis 10 min"

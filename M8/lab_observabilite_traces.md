@@ -4,6 +4,8 @@
 
 > **Leçon d'origine :** M8 · section « Scaling & Production » · leçon `s3l5`.
 > Garde la leçon ouverte à côté : elle porte le contexte pédagogique complet, ce document est ton support d'exécution.
+>
+> **Niveau : semi-guidé**, le but et les repères sont donnés : le chemin, c'est à toi de le trouver.
 
 ## Contexte
 
@@ -18,7 +20,7 @@ Savoir LIRE une trace d'agent, coût par run et par étape, tokens, itérations,
 1. Brancher Langfuse (ou LangSmith) sur l'agent LangGraph du codealong, lancer un run sain, et retrouver dans l'interface : coût du run, tokens in/out par étape, latence LLM vs outil
 2. Casser l'outil (retour vide, comme la nuit d'Idris), plafonner : graph.invoke(entrees, config={"recursion_limit": 5}), attraper GraphRecursionError, puis LIRE la trace de la boucle : 5 itérations quasi identiques, contexte qui enfle à chaque tour
 3. Identifier l'étape GLOUTONNE dans la trace (celle qui relit tout l'historique) et noter son coût unitaire, c'est le carburant n°2 de la facture (réflexe M6 : cache sur le préfixe stable, résumé du reste)
-4. Extrapoler TA nuit avec la formule s3l2 : ton coût mesuré par itération × 1 000-2 400 itérations (cycle 15-35 s × 10 h), hypothèses affichées : tu viens de chiffrer l'incident que tu ne paieras pas
+4. Extrapoler TA nuit avec la formule s3l2 : ton coût mesuré par itération × 1 000-2 400 itérations (cycle 15-35 s × 10 h), hypothèses affichées : tu viens de chiffrer l'incident que tu ne paieras pas
 5. Corriger (erreur d'outil structurée + budget dans l'état + interrupt() avant l'action finale), relancer, et capturer LA trace de preuve : run terminé proprement sous le budget, approbation HITL visible, c'est la pièce maîtresse de ton capstone
 6. Instrumenter les 7 métriques de production (coût/run, tokens/run, itérations/run, succès PAR ÉVAL, latence, taux d'interruption HITL, erreurs d'outils), un run qui finit À la limite est un échec silencieux : vérifie le tien
 
@@ -28,4 +30,4 @@ Ta trace annotée : le coût mesuré des 5 itérations, l'étape gloutonne, l'e
 
 ---
 
-*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*
+*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*

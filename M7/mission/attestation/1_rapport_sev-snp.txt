@@ -1,0 +1,85 @@
+# Pièce 1 · le rapport SEV-SNP de la VM
+# Le client a tiré un nonce frais de 64 octets et l'a envoyé à la VM, qui demande son rapport au processeur. Format exact de la sortie de la version actuelle de snpguest ; valeurs d'exemple ; les champs inutiles au lab sont remplacés par […].
+# Reconstitution pédagogique : valeurs d'exemple, formats réels.
+
+# Côté VM (opérateur) : le nonce de 64 octets envoyé par le client devient REPORT_DATA
+$ snpguest report attestation-report.bin request-file.bin
+
+# Côté client : lecture du rapport reçu
+$ snpguest display report attestation-report.bin
+Attestation Report:
+
+Version:                      3
+
+Guest SVN:                    0
+
+Guest Policy (0x30000):
+  ABI Major:     0
+  ABI Minor:     0
+  SMT Allowed:   true
+  Migrate MA:    false
+  Debug Allowed: false
+  Single Socket: false
+  CXL Allowed:   false
+  AEX 256 XTS:   false
+  RAPL Allowed:  false
+  Ciphertext hiding: false
+  Page Swap Disable: false
+
+[…]
+
+VMPL:                         1
+
+Signature Algorithm:          1
+
+[…]
+
+Report Data:
+03 B9 68 9F 05 04 A2 D2 64 71 EA 91 2F 1B 86 FB
+D2 8E A7 AE 13 EC A0 F2 AF 42 24 8D 06 66 6F 64
+E6 6A 55 CA 3A 57 18 0B FB 30 D4 47 BD 53 86 D9
+E0 92 30 EA A8 83 AC 61 F6 17 7B 6E 17 99 90 02
+
+Measurement:
+80 BF 53 D7 C2 AC 9A 86 9C AB C3 82 74 3E 11 0C
+5A 7D 68 0E 32 22 1D 84 C1 CB E6 18 DC B3 97 5F
+34 30 6F 9C 9A 45 D4 72 39 E5 DA 3C B0 77 E5 22
+
+Host Data:
+ED 89 78 30 19 92 CA BF A2 D7 28 38 F7 55 68 34
+9E 03 D1 00 AC AB 47 51 51 49 15 08 A9 C8 82 F4
+
+[…]
+
+Reported TCB:
+
+TCB Version:
+  Microcode:   213
+  SNP:         22
+  TEE:         0
+  Boot Loader: 4
+  FMC:         None
+
+[…]
+
+Chip ID:
+16 C6 D3 3A 9F 87 84 F7 29 B8 2A 6A 66 4E B4 CC
+BB 3F 3D 6D B7 BF 85 76 02 09 9A 18 FB 2B 37 D9
+77 49 ED A7 29 45 D3 3E 60 6B 4D CE C2 E4 B1 50
+DE 16 A7 DB FC 48 D3 A7 3D 6D 64 24 00 08 3B E1
+
+[…]
+
+Signature:
+  R:
+D3 F7 10 C6 8A 9E F0 1D 7E 18 EF A2 D6 7D 76 5D
+19 94 DD 3D CC 74 07 55 57 EC 70 16 46 0B 52 B7
+BA B1 56 EB B1 C8 F9 33 08 25 BA E0 23 9A 8B D6
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+  S:
+04 7B CA 83 8B 79 DE 63 CD 94 3B EE 73 F4 98 8D
+64 C3 EC 03 A1 4D CC 01 6F B3 39 6D 9E 1C 83 CE
+7C F6 6E FC 6E 23 49 AE 88 7B AE 7A A2 1B 09 0E
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00

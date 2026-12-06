@@ -1,13 +1,15 @@
-# LAB (guidé) · gradient checkpointing en pratique
+# Lab · gradient checkpointing en pratique
 
 **academy IA by café crème · M5 · Advanced Training** · *la preuve avant la promesse*
 
 > **Leçon d'origine :** M5 · section « Optimization & Speed » · leçon `s3l6`.
 > Garde la leçon ouverte à côté : elle porte le contexte pédagogique complet, ce document est ton support d'exécution.
+>
+> **Niveau : semi-guidé**, le but et les repères sont donnés : le chemin, c'est à toi de le trouver.
 
 ## Contexte
 
-Le levier le plus rentable quand les activations débordent, et le plus mal configuré. Ce lab guidé te fait activer le checkpointing sur un bloc transformer, prédire l'effet AVANT de mesurer, puis vérifier. Faisable sur n'importe quel GPU (même modeste) : c'est le geste qui compte, pas la taille du modèle.
+Le levier le plus rentable quand les activations débordent, et le plus mal configuré. Ce lab te fait activer le checkpointing sur un bloc transformer, prédire l'effet AVANT de mesurer, puis vérifier. Faisable sur n'importe quel GPU (même modeste) : c'est le geste qui compte, pas la taille du modèle.
 
 ## Objectif
 
@@ -27,4 +29,4 @@ Ton relevé : VRAM avant/après, surcoût temps observé, et ta config d'accumu
 
 ---
 
-*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*
+*Un souci avec ce lab (lien mort, étape ambiguë, résultat impossible à reproduire) ? Ouvre une issue sur ce repo : un lab qui ne se termine pas est un défaut, pas une fatalité.*

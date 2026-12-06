@@ -1,0 +1,31 @@
+$ export HOST_NODE_ADDR=node-01.cluster.example:29400
+$ NCCL_DEBUG=INFO torchrun --nnodes=2 --nproc-per-node=2 \
+    --rdzv-backend=c10d --rdzv-endpoint=$HOST_NODE_ADDR train.py --deepspeed ds_config.json
+
+# lancement du 23/11/2026, 08:00 UTC
+# ---- console de node-01 ----
+[train.py] RANK=0 LOCAL_RANK=0 WORLD_SIZE=4 MASTER_ADDR=node-01.cluster.example MASTER_PORT=41873
+[train.py] RANK=1 LOCAL_RANK=1 WORLD_SIZE=4 MASTER_ADDR=node-01.cluster.example MASTER_PORT=41873
+node-01:48211:48211 [0] NCCL INFO NCCL version 2.30.3+cuda13.0
+node-01:48211:48211 [0] NCCL INFO Initialized NET plugin IB
+node-01:48211:48211 [0] NCCL INFO Using network IB
+node-01:48212:48212 [1] NCCL INFO NCCL version 2.30.3+cuda13.0
+node-01:48212:48212 [1] NCCL INFO Initialized NET plugin IB
+node-01:48212:48212 [1] NCCL INFO Using network IB
+node-01:48212:48249 [1] NCCL INFO Channel 00/0 : 1[1] -> 2[0] [send] via NET/IB/0/GDRDMA
+[train.py] RANK=0 données=/local/nvme/corpus num_workers=8
+[train.py] RANK=1 données=/local/nvme/corpus num_workers=8
+
+# reprise après préemption
+# ---- console de node-01 ----
+[train.py] RANK=0 LOCAL_RANK=0 WORLD_SIZE=4 MASTER_ADDR=node-01.cluster.example MASTER_PORT=40217
+[train.py] RANK=1 LOCAL_RANK=1 WORLD_SIZE=4 MASTER_ADDR=node-01.cluster.example MASTER_PORT=40217
+node-01:52904:52904 [0] NCCL INFO NCCL version 2.30.3+cuda13.0
+node-01:52904:52904 [0] NCCL INFO Initialized NET plugin IB
+node-01:52904:52904 [0] NCCL INFO Using network IB
+node-01:52905:52905 [1] NCCL INFO NCCL version 2.30.3+cuda13.0
+node-01:52905:52905 [1] NCCL INFO Initialized NET plugin IB
+node-01:52905:52905 [1] NCCL INFO Using network IB
+node-01:52905:52942 [1] NCCL INFO Channel 00/0 : 1[1] -> 2[0] [send] via NET/IB/0/GDRDMA
+[train.py] RANK=0 données=/local/nvme/corpus num_workers=8
+[train.py] RANK=1 données=/local/nvme/corpus num_workers=8

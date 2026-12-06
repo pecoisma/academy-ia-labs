@@ -1,0 +1,11 @@
+# academy IA by café crème · M7 · kit de mission · politique d'audit de l'apiserver (--audit-policy-file)
+# Niveau Metadata : qui a fait quoi, sur quelle ressource, quand ; jamais le contenu d'un Secret dans les journaux.
+apiVersion: audit.k8s.io/v1
+kind: Policy
+omitStages: ["RequestReceived"]
+rules:
+  - level: Metadata
+    resources:
+      - group: ""
+        resources: ["secrets", "configmaps"]
+  - level: Metadata

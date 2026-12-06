@@ -1,0 +1,20 @@
+{"question": "Combien de jours de congés payés ai-je par an ?", "attendu": "25"}
+{"question": "Combien de jours de télétravail puis-je faire par semaine ?", "attendu": "2"}
+{"question": "Sous quel délai dois-je saisir une note de frais ?", "attendu": "30"}
+{"question": "Quel est le plafond d'un repas en note de frais ?", "attendu": "25"}
+{"question": "Quelle part de la mutuelle l'employeur prend-il en charge ?", "attendu": "60"}
+{"question": "Avant quelle date faut-il demander une formation ?", "attendu": "31 mars"}
+{"question": "Sous quel délai transmettre un arrêt maladie aux RH ?", "attendu": "48"}
+{"question": "Quelle est la prime pour une semaine d'astreinte ?", "attendu": "120"}
+{"question": "Quelle est la longueur minimale d'un mot de passe ?", "attendu": "14"}
+{"question": "Le VPN est-il obligatoire hors site ?", "attendu": "obligatoire"}
+{"question": "Quel poste appeler si je perds mon ordinateur ?", "attendu": "4400"}
+{"question": "Combien de temps les sauvegardes sont-elles conservées ?", "attendu": "30"}
+{"question": "Puis-je copier des données clients dans un outil d'IA externe ?", "attendu": "jamais"}
+{"question": "Combien de temps le code du Wi-Fi invités est-il valable ?", "attendu": "24"}
+{"question": "À partir de quel montant faut-il trois devis pour un achat ?", "attendu": "2000"}
+{"question": "Pour un trajet de 3 heures, train ou avion ?", "attendu": "train"}
+{"question": "Quel est le plafond mensuel de la carte affaires ?", "attendu": "1500"}
+{"question": "Quels EPI porter en zone de coulée ?", "attendu": "lunettes"}
+{"question": "Où est le point de rassemblement en cas d'incendie ?", "attendu": "nord"}
+{"question": "Sous quel délai déclarer un accident du travail ?", "attendu": "24"}
